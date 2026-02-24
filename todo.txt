@@ -1,0 +1,12 @@
+
+
+cliente:
+    -determinar la carpeta a enviar
+    -comprimir la carpeta
+    -enviar info con contedino a enviar
+    -enviar
+
+servidor:
+    -determinar una ruta por defecto para guardar lo que se recibe
+    -recibir info
+    -determinar que hacer con la info
